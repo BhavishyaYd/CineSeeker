@@ -1,0 +1,52 @@
+:root {
+  /* Midnight Marquee — cinema screening-room palette */
+  --bg-primary: #0b0d12;
+  --bg-secondary: #12151c;
+  --bg-card: #181b24;
+  --accent: #e8a33d;
+  --accent-hover: #f2b854;
+  --accent-ink: #201405;
+  --velvet: #a6303d;
+  --velvet-hover: #c03d4c;
+  --text-primary: #f4efe2;
+  --text-secondary: #9aa0ae;
+  --rating: #e8a33d;
+  --success: #4f9d6e;
+  --error: #c0453a;
+  --glass-bg: rgba(11, 13, 18, 0.74);
+  --glass-border: rgba(244, 239, 226, 0.09);
+  --shadow-lg: 0 28px 60px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 16px 40px rgba(0, 0, 0, 0.36);
+  --radius-xl: 26px;
+  --radius-lg: 18px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+  --container-width: 1280px;
+  --header-height: 82px;
+  --transition-fast: 180ms ease;
+  --transition-base: 260ms ease;
+
+  /* Type system: display face for headlines/titles, body for UI copy,
+     mono for numeric "ticket" data (ratings, runtime, year, budget). */
+  --font-family: "Inter", "Segoe UI", sans-serif;
+  --font-display: "Bebas Neue", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root[data-theme="light"] {
+  --bg-primary: #f6f1e4;
+  --bg-secondary: #ede4ce;
+  --bg-card: #fffdf7;
+  --accent: #b5761f;
+  --accent-hover: #96611a;
+  --accent-ink: #fffaf0;
+  --velvet: #8f2733;
+  --velvet-hover: #a6303d;
+  --text-primary: #201a12;
+  --text-secondary: #5b5142;
+  --rating: #96611a;
+  --glass-bg: rgba(255, 253, 247, 0.78);
+  --glass-border: rgba(32, 26, 18, 0.1);
+  --shadow-lg: 0 28px 60px rgba(32, 26, 18, 0.14);
+  --shadow-md: 0 16px 40px rgba(32, 26, 18, 0.1);
+}

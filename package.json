@@ -1,0 +1,10 @@
+{
+  "name": "cineseeker",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CineSeeker — a movie discovery site powered by TMDB, with a secure serverless proxy and Supabase-backed user watchlists.",
+  "engines": {
+    "node": ">=18"
+  }
+}
